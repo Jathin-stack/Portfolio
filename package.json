@@ -1,0 +1,10 @@
+{
+  "name": "jathin-devidi-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio of Jathin Devidi — AI Engineer & ML Specialist",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx -y serve .",
+    "deploy": "npx -y vercel"
+  }
+}
